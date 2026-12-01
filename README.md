@@ -20,4 +20,8 @@ Reference site: [IPTV UK](https://iptv-uk.org)
 ## Interactive Utilities & Mirrors
 - [Interactive UK 50 FPS Bandwidth & Smart TV Compatibility Checker](https://progood443-lgtm.github.io/uk-tv-bandwidth-checker/)
 - [Google Apps Script UK Streaming Diagnostic Sheet](https://script.google.com/macros/s/AKfycbwDt_qVXBSEjmdPrd73r7RetOXPUyHkGuc5gYZpuO8vp9lRU7uNEsbCdVbATQ8u3LWojA/exec)
+- [Google Sites UK 50 FPS Diagnostics Hub](https://sites.google.com/view/iptvukdiagnosticshub)
+- [Public Google Doc Technical Reference](https://docs.google.com/document/d/e/2PACX-1vQPs-Tp0Udg14nZVtr3OcxBKmCvkbSFHqs7jewAuyuJfjfB67dODktOo8x7-Iw1SrancOhH8Flp6Dhn/pub)
+- [UK Broadband & Telehouse Peering Nodes Map](https://www.google.com/maps/d/viewer?mid=1CiUK9NAStjOQUikZ9u52_T5rz-vmIV8)
+- [GitHub Gist UK 50 FPS Bitrate & ISP Matrix](https://gist.github.com/progood443-lgtm/d20b1e2cc7a86b893943a1c96fe15ba2)
 - [Quick UK Firestick 29938 & ISP Filter Cheatsheet](https://telegra.ph/Quick-weekend-troubleshooting-checklist-when-UK-live-sports-or-4K-Smart-TV-streams-freeze-at-Saturday-1500-GMT-12-01)
