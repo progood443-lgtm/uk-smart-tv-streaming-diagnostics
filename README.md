@@ -17,3 +17,7 @@ Open reference checklist and zero-dependency DNS latency script (`dns-check.mjs`
 - **DNS Test Tool:** Run `node dns-check.mjs` locally to compare Cloudflare (`1.1.1.1`), Google (`8.8.8.8`), and Quad9 (`9.9.9.9`) resolution latency before editing router/player DNS.
 
 Reference site: [IPTV UK](https://iptv-uk.org)
+## Interactive Utilities & Mirrors
+- [Interactive UK 50 FPS Bandwidth & Smart TV Compatibility Checker](https://progood443-lgtm.github.io/uk-tv-bandwidth-checker/)
+- [Google Apps Script UK Streaming Diagnostic Sheet](https://script.google.com/macros/s/AKfycbwDt_qVXBSEjmdPrd73r7RetOXPUyHkGuc5gYZpuO8vp9lRU7uNEsbCdVbATQ8u3LWojA/exec)
+- [Quick UK Firestick 29938 & ISP Filter Cheatsheet](https://telegra.ph/Quick-weekend-troubleshooting-checklist-when-UK-live-sports-or-4K-Smart-TV-streams-freeze-at-Saturday-1500-GMT-12-01)
